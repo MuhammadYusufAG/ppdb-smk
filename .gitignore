@@ -1,0 +1,45 @@
+# See http://github.com/github/ignore for more about gitignore patterns
+
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+.build/
+
+# Environment variables
+.env*
+*.local.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vercel
+.vercel
+
+# Vercel build snippet
+output/
+
+# Storybook cache
+/.storybook/main.js
+
+# TypeScript
+*.tsbuildinfo
+*.texinfo
+*.config-d.ts
+
+# Tailwind
+/.config/tailwindcss
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local auth files
+.authinfo_user
+.authinfo_net
